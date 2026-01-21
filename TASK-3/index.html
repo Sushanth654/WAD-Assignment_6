@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Visibility Toggle</title>
+</head>
+<body>
+    <h2>Password Visibility Toggle</h2>
+    <label for="password">Password:</label>
+    <input type="password" id="password"/>
+    <input type="checkbox" id="toggle" onclick="togglePassword()">Show Password </input>
+</body>
+<script>
+    function togglePassword(){
+        var password = document.getElementById("password");
+        if(password.type == "password"){
+            password.type = "text";
+        }
+        else{
+            password.type = "password";
+        }
+    }
+</script>
+</html>
